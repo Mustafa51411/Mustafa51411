@@ -17,8 +17,14 @@
   <a href="https://www.behance.net/amitcohen18" target="_blank">
     <img src="https://img.shields.io/badge/Behance-Mustafa_Abdelaziz-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
   </a>
-  <a href="https://www.instagram.com/abdelaziz2440" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-abdelaziz2440-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://www.instagram.com/mostafaabdelaziz0" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-mostafaabdelaziz0-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://x.com/mustafa_abd_dev" target="_blank">
+    <img src="https://img.shields.io/badge/X-mustafa__abd__dev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://dev.to/mustafaabdelaziz" target="_blank">
+    <img src="https://img.shields.io/badge/dev.to-mustafaabdelaziz-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to" />
   </a>
   <a href="mailto:mustafaabdelaziz514@gmail.com">
     <img src="https://img.shields.io/badge/Email-mustafaabdelaziz514%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
