@@ -8,7 +8,7 @@
   <a href="https://www.mostafaabdelaziz.site/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Portfolio-mostafaabdelaziz.site-0284c7?style=for-the-badge&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/mustafa-abdelaziz-ab0b11254" target="_blank">
+  <a href="https://www.linkedin.com/in/mustafa-abdelaziz-dev" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Mustafa_Abdelaziz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.upwork.com/freelancers/~01d28ff14b7625c5e1" target="_blank">
@@ -152,7 +152,7 @@ Guides: [How much does a SaaS MVP cost?](https://www.mostafaabdelaziz.site/blog/
   </a>
   &nbsp;
   &nbsp;
-  <a href="https://www.linkedin.com/in/mustafa-abdelaziz-ab0b11254">
+  <a href="https://www.linkedin.com/in/mustafa-abdelaziz-dev">
     <img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <br/><br/>
