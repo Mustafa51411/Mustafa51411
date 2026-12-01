@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,23,42,2,132,199,99,102,241&height=220&section=header&text=Mostafa%20Abdelaziz&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Web%20Architect&descFontSize=20&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,23,42,2,132,199,99,102,241&height=220&section=header&text=Mostafa%20Abdelaziz&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=SaaS%20%26%20MVPs%20%7C%20AI%20Agents%20%7C%20Automation%20%7C%20Bots&descFontSize=20&descAlignY=62" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=650&lines=Full-Stack+Developer+%26+UI%2FUX+Designer;15%2B+Production+Apps+%26+Client+Solutions+Shipped;React+%7C+TypeScript+%7C+Next.js+%7C+Node.js;Certified+Webflow+Expert+%26+Systems+Architect;4%2C600%2B+Contributions+in+2026+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=650&lines=I+build+SaaS+products+%26+MVPs;AI+agents+%26+workflow+automation;Custom+Telegram+%2F+WhatsApp+bots;React+%7C+TypeScript+%7C+Next.js+%7C+Node.js)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://www.mostafaabdelaziz.site/" target="_blank">
@@ -12,16 +12,16 @@
     <img src="https://img.shields.io/badge/LinkedIn-Mustafa_Abdelaziz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.upwork.com/freelancers/~01d28ff14b7625c5e1" target="_blank">
-    <img src="https://img.shields.io/badge/Upwork-Top_Freelancer-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
+    <img src="https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
   </a>
   <a href="https://www.behance.net/amitcohen18" target="_blank">
     <img src="https://img.shields.io/badge/Behance-Mustafa_Abdelaziz-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
   </a>
+  <a href="https://www.instagram.com/abdelaziz2440" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-abdelaziz2440-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
   <a href="mailto:mustafaabdelaziz514@gmail.com">
     <img src="https://img.shields.io/badge/Email-mustafaabdelaziz514%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://wa.me/qr/YMPTFMC6EMHLO1" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat_Directly-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
 
@@ -31,13 +31,24 @@
 
 ### 👨‍💻 About Me
 
-Experienced **Web Designer & Full-Stack Developer** with a proven track record delivering end-to-end web architectures — from research, wireframing, and Figma design systems to responsive front-ends, scalable back-end logic, robust databases, and automated workflows.
+I'm a freelance **full-stack developer** who builds **SaaS products and MVPs, AI agents, workflow automation and custom bots** for startups and small teams. You work with me directly: no agency layer, no templates.
 
-- 🚀 **15+ Live Production Platforms**: Designed and deployed ERP systems, SaaS platforms, and high-converting e-commerce solutions globally.
-- ⚡ **High-Velocity Shipping**: Maintained **4,600+ GitHub contributions in 2026 alone**, consistently shipping clean, scalable, maintainable code.
+- 🚀 **SaaS & MVPs**: from idea and Figma design to a working product with auth, database, payments and dashboards.
+- 🤖 **AI agents**: agents with tool use, guardrails and human hand-off, built around your real process.
+- ⚙️ **Automation & bots**: webhooks, integrations and Telegram / WhatsApp bots that remove repetitive work.
 - 🩺 **Dual Background**: Holding a **Bachelor's Degree in Medicine** (Benha University) — bringing high-level analytical rigor, diagnostic clarity, and precision to software architecture and user experience.
-- 💡 **AI-Accelerated Development**: Leveraging advanced AI tools to speed up prototyping, debug complex logic, optimize web performance, and elevate user conversion rates.
-- 🌐 **Location**: Zagazig, Sharqia, Egypt &nbsp;•&nbsp; *Available for worldwide remote contracts & full-time opportunities*.
+- 🌐 **Location**: Zagazig, Sharqia, Egypt &nbsp;•&nbsp; *Available for remote contracts worldwide*.
+
+### 🧰 What I Build
+
+| Service | What you get | Read more |
+| :--- | :--- | :---: |
+| **SaaS & MVP development** | A launch-ready first version, scoped to what proves the idea | [Details](https://www.mostafaabdelaziz.site/services/mvp-development-for-startups) |
+| **AI agent development** | Custom agents that do real tasks, with limits and hand-off | [Details](https://www.mostafaabdelaziz.site/services/ai-agent-development) |
+| **Automation workflows** | Systems that connect your tools and run themselves | [Details](https://www.mostafaabdelaziz.site/services/ai-automation-workflows) |
+| **Custom bots** | Telegram and WhatsApp bots for support, sales and ops | [Details](https://www.mostafaabdelaziz.site/services/custom-bot-development) |
+
+Guides: [How much does a SaaS MVP cost?](https://www.mostafaabdelaziz.site/blog/how-much-does-a-saas-mvp-cost) • [What an AI agent can and cannot do](https://www.mostafaabdelaziz.site/blog/ai-agent-for-business-what-it-can-and-cannot-do)
 
 ---
 
@@ -81,10 +92,11 @@ Experienced **Web Designer & Full-Stack Developer** with a proven track record d
 
 ---
 
-### 🚀 Featured Production & Live Projects
+### 🚀 Featured Projects
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
+| **BuyerSignal** | AI agent platform, designed and built end to end | AI Agent, React, UI/UX | [🔗 Case study](https://www.mostafaabdelaziz.site/project/buyersignal) |
 | **Stockeddy ERP** | Full-featured inventory & operations management ERP with real-time stock, RFID tracking, role-based access, and bilingual EN/AR interfaces | React, Node.js, REST API, RFID | [🔗 Live Demo](https://stockeddy.netlify.app/dashboard) |
 | **Autocontent SaaS** | All-in-one SaaS platform automating social media content creation, design, scheduling, and publishing from a unified dashboard | Full-Stack, Automation, SaaS | [🔗 Live Platform](https://autocontent-co.netlify.app/) |
 | **Luxury Cart** | Premium automotive e-commerce storefront featuring interactive UX, responsive architecture, and conversion-optimized checkout | E-Commerce, UX/UI, Responsive | [🔗 Live Store](https://luxurycartsgroup.com/) |
@@ -133,9 +145,6 @@ Experienced **Web Designer & Full-Stack Developer** with a proven track record d
     <img src="https://img.shields.io/badge/Get_In_Touch-Email_Me-0284c7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
   </a>
   &nbsp;
-  <a href="https://wa.me/qr/YMPTFMC6EMHLO1">
-    <img src="https://img.shields.io/badge/Instant_Chat-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/mustafa-abdelaziz-ab0b11254">
     <img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
